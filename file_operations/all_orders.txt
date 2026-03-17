@@ -1,0 +1,9 @@
+tea
+coffee
+apple juice
+grape juice
+shake
+tea
+coffee
+grape juice
+shake

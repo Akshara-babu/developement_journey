@@ -1,0 +1,14 @@
+
+screen_hours=int(input("enter screen hour:"))
+
+if screen_hours<2:
+
+    print("healthy usage")
+
+elif screen_hours>=2:
+
+    print("moderate usage")
+
+elif screen_hours>=5:
+
+    print("excessive usage")

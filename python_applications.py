@@ -1,0 +1,6 @@
+print("web development")
+print("datascience and ml")
+print("AI")
+print("IOT")
+print("bigdata")
+print("game development")

@@ -1,0 +1,17 @@
+
+for r in range(1,5):
+
+    for c in range(1,5):
+
+        if c==1 or c==3:
+
+            print("o",end="\t" )
+
+        else:
+
+            print("e",end="\t")
+
+    print()
+
+
+
